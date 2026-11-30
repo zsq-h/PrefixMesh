@@ -1,0 +1,23 @@
+File: gateway
+Build ID: 8debb5d08e8a9788850c5c5a9ad084765704d27c
+Type: cpu
+Time: 2026-11-27 14:28:00 CST
+Duration: 2.10s, Total samples = 1710ms (81.34%)
+Showing nodes accounting for 1050ms, 61.40% of 1710ms total
+Showing top 15 nodes out of 423
+      flat  flat%   sum%        cum   cum%
+     530ms 30.99% 30.99%      530ms 30.99%  internal/runtime/syscall.Syscall6
+     170ms  9.94% 40.94%      170ms  9.94%  runtime.futex
+      50ms  2.92% 43.86%       50ms  2.92%  runtime.memmove
+      40ms  2.34% 46.20%       90ms  5.26%  runtime.stealWork
+      30ms  1.75% 47.95%       30ms  1.75%  internal/runtime/atomic.(*Uint32).CompareAndSwap (inline)
+      30ms  1.75% 49.71%      350ms 20.47%  runtime.findRunnable
+      30ms  1.75% 51.46%       30ms  1.75%  runtime.nextFreeFast
+      30ms  1.75% 53.22%       40ms  2.34%  runtime.unlock2
+      20ms  1.17% 54.39%      400ms 23.39%  bufio.(*Writer).Flush
+      20ms  1.17% 55.56%       20ms  1.17%  runtime.(*mspan).writeHeapBitsSmall
+      20ms  1.17% 56.73%       40ms  2.34%  runtime.(*stkframe).getStackMap
+      20ms  1.17% 57.89%       20ms  1.17%  runtime.(*timeHistogram).record
+      20ms  1.17% 59.06%       20ms  1.17%  runtime.(*timers).wakeTime (inline)
+      20ms  1.17% 60.23%       30ms  1.75%  runtime.lock2
+      20ms  1.17% 61.40%       20ms  1.17%  runtime.memclrNoHeapPointers

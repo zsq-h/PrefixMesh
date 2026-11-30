@@ -1,0 +1,26 @@
+listen: 127.0.0.1:18080
+admin: 127.0.0.1:18081
+tool_url: http://127.0.0.1:18200
+redis: 127.0.0.1:16379
+database: postgres://prefixmesh@127.0.0.1:15432/prefixmesh?sslmode=disable
+policy: prefix_mesh
+path: v1_optimized
+hash: approx_bytes
+nodes:
+  - http://127.0.0.1:18101
+  - http://127.0.0.1:18102
+index_capacity: 262144
+index_ttl: 300s
+alpha: 1
+beta: 0.65
+gamma: 0.8
+soft: 16
+hard: 24
+overload_gap: 8
+rpm: 60000
+tpm: 50000000
+cache_ttl: 120s
+ttft: 3s
+upstream_timeout: 180s
+scrape_interval: 250ms
+

@@ -1,0 +1,12 @@
+{
+  "setup": 0,
+  "build": 0,
+  "dependencies": 0,
+  "replicas": 0,
+  "gateway": 0,
+  "workloads": 0,
+  "routing": 1,
+  "chaos": 0,
+  "cleanup": 0,
+  "worker_sequence_rerun": 0
+}

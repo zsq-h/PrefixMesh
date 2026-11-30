@@ -1,0 +1,30 @@
+goos: linux
+goarch: amd64
+pkg: prefixmesh/internal/router
+cpu: Intel Xeon Processor (Cascadelake)
+BenchmarkRouting/N2/Full-16         	   84337	      3546 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N2/Full-16         	   85076	      3544 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N2/Full-16         	   83235	      3553 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N2/Overflow-16     	64244092	         4.686 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N2/Overflow-16     	65978089	         4.856 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N2/Overflow-16     	60073324	         4.823 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Full-16        	   67711	      4450 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Full-16        	   66930	      4483 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Full-16        	   67538	      4434 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Overflow-16    	11116027	        27.08 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Overflow-16    	10527630	        28.38 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N16/Overflow-16    	10867315	        27.07 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Full-16        	   40430	      7415 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Full-16        	   39768	      7539 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Full-16        	   40174	      7491 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Overflow-16    	10965637	        27.35 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Overflow-16    	10976826	        27.28 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N64/Overflow-16    	10923358	        27.21 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Full-16       	   15349	     19496 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Full-16       	   15608	     19220 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Full-16       	   15411	     19386 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Overflow-16   	10912183	        27.58 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Overflow-16   	10700173	        27.83 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRouting/N256/Overflow-16   	10867477	        27.64 ns/op	       0 B/op	       0 allocs/op
+PASS
+ok  	prefixmesh/internal/router	7.249s

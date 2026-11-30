@@ -1,0 +1,36 @@
+A c=16 round_robin:approx_bytes
+  1280/1280 complete, APC 64.27%, TTFT p99 884.7369045444068 ms, wall 138.2 s
+A c=16 least_inflight:approx_bytes
+  1280/1280 complete, APC 65.50%, TTFT p99 1074.8707476345592 ms, wall 135.5 s
+A c=16 consistent_hash:approx_bytes
+  1280/1280 complete, APC 76.72%, TTFT p99 679.237655515899 ms, wall 123.3 s
+A c=16 prefix_mesh:approx_bytes
+  1280/1280 complete, APC 77.01%, TTFT p99 746.1370706016914 ms, wall 118.6 s
+A c=16 prefix_mesh:exact_tokens
+  1280/1280 complete, APC 77.08%, TTFT p99 641.6589203651541 ms, wall 119.5 s
+A c=32 round_robin:approx_bytes
+  1280/1280 complete, APC 63.63%, TTFT p99 1511.154137970589 ms, wall 107.1 s
+A c=32 least_inflight:approx_bytes
+  1280/1280 complete, APC 65.64%, TTFT p99 1770.2204503747635 ms, wall 100.2 s
+A c=32 consistent_hash:approx_bytes
+  1280/1280 complete, APC 76.72%, TTFT p99 1452.0478466450004 ms, wall 87.2 s
+A c=32 prefix_mesh:approx_bytes
+  1280/1280 complete, APC 75.86%, TTFT p99 1463.8859882485126 ms, wall 85.5 s
+A c=32 prefix_mesh:exact_tokens
+  1280/1280 complete, APC 75.64%, TTFT p99 1511.0315905202883 ms, wall 85.6 s
+B c=32 round_robin:approx_bytes
+  480/480 complete, APC 90.28%, TTFT p99 976.3554242937244 ms, wall 20.2 s
+B c=32 least_inflight:approx_bytes
+  480/480 complete, APC 89.77%, TTFT p99 831.1732245699386 ms, wall 19.3 s
+B c=32 consistent_hash:approx_bytes
+  480/480 complete, APC 93.58%, TTFT p99 578.2491438629195 ms, wall 20.7 s
+B c=32 prefix_mesh:approx_bytes
+  480/480 complete, APC 92.80%, TTFT p99 770.565098443476 ms, wall 18.4 s
+B c=48 round_robin:approx_bytes
+  480/480 complete, APC 90.33%, TTFT p99 1010.3589730639937 ms, wall 16.7 s
+B c=48 least_inflight:approx_bytes
+  480/480 complete, APC 90.28%, TTFT p99 1120.0016043501091 ms, wall 15.6 s
+B c=48 consistent_hash:approx_bytes
+  480/480 complete, APC 93.58%, TTFT p99 703.1390858214551 ms, wall 17.5 s
+B c=48 prefix_mesh:approx_bytes
+  480/480 complete, APC 90.03%, TTFT p99 982.8047969032187 ms, wall 15.7 s

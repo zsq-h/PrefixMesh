@@ -1,0 +1,32 @@
+{
+  "source": "CPU stub + live PostgreSQL/Redis",
+  "worker": {
+    "tenant": "chaos-cpu-1795760827749824332",
+    "killed_worker_pid": 7810,
+    "unique_run_ids": 20,
+    "same_run_for_every_replay": true,
+    "conflicting_payload_http_status": 409,
+    "cross_tenant_query_http_status": 404,
+    "database_rows": 20,
+    "database_unique_keys": 20,
+    "statuses": {
+      "SUCCEEDED": 20
+    },
+    "min_llm_turns": 4,
+    "max_llm_turns": 4,
+    "tool_effects_committed_before_kill": 4,
+    "tool_effects_audit_rows": 60,
+    "distinct_tool_effects": 60,
+    "tool_step_rows": 60,
+    "tool_http_replays_served_from_audit": 4,
+    "audited_tool_log_lines": 60,
+    "duplicate_tool_effects": 0,
+    "recovery_elapsed_s": 9.323104126000544,
+    "pass": true
+  },
+  "dlq": {
+    "failed_run_id": "b5aa2822-3176-4cc9-b2fe-70d75318e3a8",
+    "dead_letter_entries": 1,
+    "pass": true
+  }
+}

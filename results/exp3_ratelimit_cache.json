@@ -1,0 +1,106 @@
+{
+  "source": "live Redis + CPU HTTP/SSE stub",
+  "concurrency": 200,
+  "atomic_rpm": {
+    "accepted": 20,
+    "rejected": 180,
+    "overshoot": 0,
+    "wall_s": 0.129355832003057,
+    "retry_after_count": 180,
+    "redis_fallback_count": 0.0,
+    "status_counts": {
+      "200": 20,
+      "429": 180
+    },
+    "pass": true
+  },
+  "atomic_tpm": {
+    "accepted": 1,
+    "rejected": 199,
+    "overshoot": 0,
+    "pass": true
+  },
+  "raw_redis_atomicity": {
+    "rpm": {
+      "accepted": 20,
+      "rejected": 180,
+      "overshoot": 0,
+      "wall_s": 0.0758638080151286,
+      "pass": true
+    },
+    "tpm": {
+      "accepted": 1,
+      "rejected": 199,
+      "overshoot": 0,
+      "wall_s": 0.07995749899419025,
+      "pass": true
+    }
+  },
+  "mixed_path": {
+    "redis_admissions": 12,
+    "local_admissions": 8.0,
+    "total_admissions": 20,
+    "overshoot": 0,
+    "pass": true
+  },
+  "lua_settlement": {
+    "refund": {
+      "admission": [
+        "1",
+        "0"
+      ],
+      "settlement": "1",
+      "tpm_balance": 900.0833333333334,
+      "settlement_replay": "0",
+      "pass": true
+    },
+    "overage": {
+      "admission": [
+        "1",
+        "0"
+      ],
+      "settlement": "1",
+      "tpm_balance": 550.0666666666667,
+      "settlement_replay": "0",
+      "pass": true
+    },
+    "bounded_debit": {
+      "admission": [
+        "1",
+        "0"
+      ],
+      "settlement": "1",
+      "tpm_balance": -100.0,
+      "settlement_replay": "0",
+      "pass": true
+    }
+  },
+  "http_settlement": {
+    "refund_balance": 968.0,
+    "overage_balance": 700.0166666666667,
+    "disconnect_balance": 894.0166666666667,
+    "upstream_cancel_count": 1.0,
+    "pass": true
+  },
+  "singleflight": {
+    "total_waiters": 200,
+    "matching_follower_count": 199,
+    "upstream_calls": 1.0,
+    "successful_followers": 179,
+    "short_waiters_504": 20,
+    "short_waiter_max_ms": 141.97569398675114,
+    "cross_tenant_added_calls": 1.0,
+    "pass": true
+  },
+  "owner_timeout": {
+    "owner_http_status": 504,
+    "follower_http_status": 200,
+    "upstream_calls": 1.0,
+    "pass": true
+  },
+  "redis_offline": {
+    "success": 24,
+    "fallback_count": 24.0,
+    "pass": true
+  }
+}

@@ -1,0 +1,12 @@
+waiting for server to start.... done
+server started
+psql:scripts/init_db.sql:19: NOTICE:  relation "agent_runs" already exists, skipping
+CREATE TABLE
+psql:scripts/init_db.sql:20: NOTICE:  relation "agent_runnable" already exists, skipping
+CREATE INDEX
+psql:scripts/init_db.sql:21: NOTICE:  relation "agent_dead_unsent" already exists, skipping
+CREATE INDEX
+psql:scripts/init_db.sql:32: NOTICE:  relation "agent_steps" already exists, skipping
+CREATE TABLE
+psql:scripts/init_db.sql:40: NOTICE:  relation "tool_audit" already exists, skipping
+CREATE TABLE

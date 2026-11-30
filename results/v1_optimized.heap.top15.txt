@@ -1,0 +1,23 @@
+File: exp1-proxy.test
+Build ID: ebf7d48b261bc11e814ca14f91bf89d978044886
+Type: alloc_space
+Time: 2026-11-27 14:27:56 CST
+Showing nodes accounting for 256.12MB, 99.01% of 258.68MB total
+Dropped 18 nodes (cum <= 1.29MB)
+Showing top 15 nodes out of 34
+      flat  flat%   sum%        cum   cum%
+   85.01MB 32.86% 32.86%   185.51MB 71.72%  encoding/json.Unmarshal
+      68MB 26.29% 59.15%    84.50MB 32.67%  encoding/json.(*decodeState).object
+      31MB 11.98% 71.14%   225.53MB 87.19%  prefixmesh/internal/proxy.stream
+      27MB 10.44% 81.57%       27MB 10.44%  bytes.NewReader
+   16.50MB  6.38% 87.95%    16.50MB  6.38%  reflect.New
+      16MB  6.19% 94.14%       16MB  6.19%  encoding/json.(*scanner).pushParseState
+       8MB  3.09% 97.23%   193.51MB 74.81%  prefixmesh/internal/proxy.parse
+       2MB  0.77% 98.01%        2MB  0.77%  runtime.allocm
+    1.72MB  0.67% 98.67%     1.72MB  0.67%  runtime/pprof.StartCPUProfile
+    0.88MB  0.34% 99.01%     1.41MB  0.55%  compress/flate.NewWriter (inline)
+         0     0% 99.01%     1.41MB  0.55%  compress/gzip.(*Writer).Write
+         0     0% 99.01%    84.50MB 32.67%  encoding/json.(*decodeState).unmarshal
+         0     0% 99.01%    84.50MB 32.67%  encoding/json.(*decodeState).value
+         0     0% 99.01%       16MB  6.19%  encoding/json.checkValid
+         0     0% 99.01%    16.50MB  6.38%  encoding/json.indirect

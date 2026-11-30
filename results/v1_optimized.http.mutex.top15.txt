@@ -1,0 +1,23 @@
+File: gateway
+Build ID: 8debb5d08e8a9788850c5c5a9ad084765704d27c
+Type: delay
+Time: 2026-11-27 14:28:02 CST
+Showing nodes accounting for 29.79ms, 99.74% of 29.87ms total
+Dropped 168 nodes (cum <= 0.15ms)
+Showing top 15 nodes out of 151
+      flat  flat%   sum%        cum   cum%
+   24.63ms 82.48% 82.48%    24.63ms 82.48%  runtime.unlock (inline)
+    2.82ms  9.43% 91.90%     2.82ms  9.43%  runtime._LostContendedRuntimeLock
+    2.34ms  7.84% 99.74%     2.34ms  7.84%  sync.(*Mutex).Unlock
+         0     0% 99.74%     0.50ms  1.69%  bufio.(*Reader).Peek
+         0     0% 99.74%     0.16ms  0.54%  bufio.(*Reader).ReadSlice
+         0     0% 99.74%     0.67ms  2.23%  bufio.(*Reader).fill
+         0     0% 99.74%     0.65ms  2.19%  bufio.(*Writer).Flush
+         0     0% 99.74%     0.25ms  0.85%  bufio.NewReaderSize
+         0     0% 99.74%     0.50ms  1.66%  bufio.NewWriterSize
+         0     0% 99.74%     0.18ms  0.59%  encoding/json.Marshal
+         0     0% 99.74%     0.18ms  0.59%  encoding/json.newEncodeState
+         0     0% 99.74%     0.18ms   0.6%  fmt.Fprintf
+         0     0% 99.74%     0.23ms  0.77%  fmt.newPrinter
+         0     0% 99.74%     1.39ms  4.66%  github.com/redis/go-redis/v9.(*Options).init.NewDialer.func1
+         0     0% 99.74%     1.39ms  4.66%  github.com/redis/go-redis/v9.(*baseClient).dial

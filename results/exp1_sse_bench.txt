@@ -1,0 +1,12 @@
+goos: linux
+goarch: amd64
+pkg: prefixmesh/internal/proxy
+cpu: Intel Xeon Processor (Cascadelake)
+BenchmarkSSE/v0_naive-16         	    6324	     46995 ns/op	   65899 B/op	     503 allocs/op
+BenchmarkSSE/v0_naive-16         	    6758	     46781 ns/op	   65896 B/op	     503 allocs/op
+BenchmarkSSE/v0_naive-16         	    6789	     46304 ns/op	   65896 B/op	     503 allocs/op
+BenchmarkSSE/v1_optimized-16     	   85862	      3340 ns/op	     393 B/op	      10 allocs/op
+BenchmarkSSE/v1_optimized-16     	   87679	      3384 ns/op	     392 B/op	      10 allocs/op
+BenchmarkSSE/v1_optimized-16     	   86944	      3399 ns/op	     392 B/op	      10 allocs/op
+PASS
+ok  	prefixmesh/internal/proxy	1.819s

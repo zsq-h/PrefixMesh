@@ -1,0 +1,9 @@
+.runtime/
+bin/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw per-request trace dumps (tens of MB); aggregated benchmarks are tracked in results/REPORT.md
+results/exp2A_routing.json
+results/exp2B_routing.json

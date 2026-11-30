@@ -1,0 +1,15 @@
+?   	prefixmesh/bench	[no test files]
+?   	prefixmesh/cmd/agent-worker	[no test files]
+?   	prefixmesh/cmd/gateway	[no test files]
+?   	prefixmesh/cmd/mock-upstream	[no test files]
+?   	prefixmesh/cmd/tool-server	[no test files]
+?   	prefixmesh/internal/agent	[no test files]
+?   	prefixmesh/internal/cache	[no test files]
+?   	prefixmesh/internal/config	[no test files]
+?   	prefixmesh/internal/metrics	[no test files]
+ok  	prefixmesh/internal/proxy	1.759s
+?   	prefixmesh/internal/ratelimit	[no test files]
+ok  	prefixmesh/internal/resilience	1.027s
+ok  	prefixmesh/internal/router	1.029s
+?   	prefixmesh/internal/telemetry	[no test files]
+?   	prefixmesh/scripts/lua	[no test files]

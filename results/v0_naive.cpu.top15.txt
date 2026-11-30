@@ -1,0 +1,24 @@
+File: exp1-proxy.test
+Build ID: ebf7d48b261bc11e814ca14f91bf89d978044886
+Type: cpu
+Time: 2026-11-27 14:27:50 CST
+Duration: 2.81s, Total samples = 3610ms (128.49%)
+Showing nodes accounting for 1680ms, 46.54% of 3610ms total
+Dropped 107 nodes (cum <= 18.05ms)
+Showing top 15 nodes out of 219
+      flat  flat%   sum%        cum   cum%
+     260ms  7.20%  7.20%      260ms  7.20%  runtime.memclrNoHeapPointers
+     180ms  4.99% 12.19%      180ms  4.99%  runtime.futex
+     140ms  3.88% 16.07%      430ms 11.91%  runtime.scanobject
+     120ms  3.32% 19.39%      120ms  3.32%  runtime.nextFreeFast (inline)
+     120ms  3.32% 22.71%      170ms  4.71%  runtime.scanblock
+     110ms  3.05% 25.76%      390ms 10.80%  encoding/json.checkValid
+     110ms  3.05% 28.81%      130ms  3.60%  runtime.(*mspan).writeHeapBitsSmall
+     100ms  2.77% 31.58%      580ms 16.07%  runtime.mallocgcSmallScanNoHeader
+     100ms  2.77% 34.35%      100ms  2.77%  runtime.typePointers.next
+      90ms  2.49% 36.84%      450ms 12.47%  runtime.mapassign_faststr
+      80ms  2.22% 39.06%      150ms  4.16%  runtime.findObject
+      80ms  2.22% 41.27%     1080ms 29.92%  runtime.mallocgc
+      70ms  1.94% 43.21%       90ms  2.49%  encoding/json.(*decodeState).scanWhile
+      60ms  1.66% 44.88%      110ms  3.05%  encoding/json.stateEndValue
+      60ms  1.66% 46.54%       60ms  1.66%  runtime.(*gcBits).bitp (inline)

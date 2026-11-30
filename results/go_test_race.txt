@@ -1,0 +1,31 @@
+?   	prefixmesh/bench	[no test files]
+?   	prefixmesh/cmd/agent-worker	[no test files]
+?   	prefixmesh/cmd/gateway	[no test files]
+?   	prefixmesh/cmd/mock-upstream	[no test files]
+?   	prefixmesh/cmd/tool-server	[no test files]
+?   	prefixmesh/internal/agent	[no test files]
+?   	prefixmesh/internal/cache	[no test files]
+?   	prefixmesh/internal/config	[no test files]
+?   	prefixmesh/internal/metrics	[no test files]
+=== RUN   TestPreTokenTimeoutAndNoRetryAfterFlush
+--- PASS: TestPreTokenTimeoutAndNoRetryAfterFlush (0.07s)
+=== RUN   TestDisconnect1000Concurrent
+    proxy_test.go:124: baseline=2 final=2 active=0 upstream_started=1000 upstream_canceled=1000
+--- PASS: TestDisconnect1000Concurrent (0.71s)
+=== RUN   TestParseToolOnlyFrames
+--- PASS: TestParseToolOnlyFrames (0.00s)
+PASS
+ok  	prefixmesh/internal/proxy	1.871s
+?   	prefixmesh/internal/ratelimit	[no test files]
+=== RUN   TestSlidingWindowAndHalfOpen
+--- PASS: TestSlidingWindowAndHalfOpen (0.00s)
+PASS
+ok  	prefixmesh/internal/resilience	1.019s
+=== RUN   TestCanonicalBlockPrefixAndCacheIsolation
+--- PASS: TestCanonicalBlockPrefixAndCacheIsolation (0.00s)
+=== RUN   TestOverflowAndConsistentAffinity
+--- PASS: TestOverflowAndConsistentAffinity (0.00s)
+PASS
+ok  	prefixmesh/internal/router	1.029s
+?   	prefixmesh/internal/telemetry	[no test files]
+?   	prefixmesh/scripts/lua	[no test files]

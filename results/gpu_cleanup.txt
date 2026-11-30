@@ -1,0 +1,6 @@
+waiting for server to shut down.... done
+server stopped
+index, name, memory.used [MiB], memory.total [MiB]
+0, NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+1, NVIDIA A100-PCIE-40GB, 0 MiB, 40960 MiB
+pid, process_name, used_gpu_memory [MiB]

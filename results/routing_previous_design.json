@@ -1,0 +1,341 @@
+{
+  "A": [
+    {
+      "concurrency": 16,
+      "policy": "round_robin",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 50.73798218561042,
+      "ttft_ms": {
+        "0.5": 168.28251699917018,
+        "0.95": 834.5272817503428,
+        "0.99": 1305.770271549119
+      },
+      "goodput_req_s": 8.331625539512546,
+      "queries_by_node": [
+        2117816.0,
+        2114942.0
+      ]
+    },
+    {
+      "concurrency": 16,
+      "policy": "least_inflight",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 44.03105492919747,
+      "ttft_ms": {
+        "0.5": 390.8082980051404,
+        "0.95": 860.2944601036143,
+        "0.99": 1020.5021035298707
+      },
+      "goodput_req_s": 7.755440503046773,
+      "queries_by_node": [
+        2119923.0,
+        2112835.0
+      ]
+    },
+    {
+      "concurrency": 16,
+      "policy": "consistent_hash",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 50.2548929090678,
+      "ttft_ms": {
+        "0.5": 238.90024398860987,
+        "0.95": 794.3384357524332,
+        "0.99": 1302.1035714005147
+      },
+      "goodput_req_s": 7.6916860635516695,
+      "queries_by_node": [
+        2078076.0,
+        2154682.0
+      ]
+    },
+    {
+      "concurrency": 16,
+      "policy": "prefix_mesh",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 51.10086614921052,
+      "ttft_ms": {
+        "0.5": 220.96648850128986,
+        "0.95": 627.181363957061,
+        "0.99": 1109.8262484173777
+      },
+      "goodput_req_s": 8.205964513162025,
+      "queries_by_node": [
+        2114006.0,
+        2118752.0
+      ]
+    },
+    {
+      "concurrency": 16,
+      "policy": "prefix_mesh",
+      "hash": "exact_tokens",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 50.51193571661786,
+      "ttft_ms": {
+        "0.5": 263.0035174952354,
+        "0.95": 854.4586186369996,
+        "0.99": 1242.5157684247824
+      },
+      "goodput_req_s": 8.083069324656732,
+      "queries_by_node": [
+        2104522.0,
+        2128236.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "round_robin",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 49.538575085086364,
+      "ttft_ms": {
+        "0.5": 321.90037150576245,
+        "0.95": 898.4706411603837,
+        "0.99": 2382.50566400122
+      },
+      "goodput_req_s": 9.994543935407881,
+      "queries_by_node": [
+        2118621.0,
+        2114137.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "least_inflight",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 45.5464734813566,
+      "ttft_ms": {
+        "0.5": 529.904818511568,
+        "0.95": 1020.292293647071,
+        "0.99": 2397.6930545811783
+      },
+      "goodput_req_s": 9.542180819912117,
+      "queries_by_node": [
+        2115633.0,
+        2117125.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "consistent_hash",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 50.30214342516156,
+      "ttft_ms": {
+        "0.5": 296.0531120043015,
+        "0.95": 1223.2694572609014,
+        "0.99": 2404.3664105667276
+      },
+      "goodput_req_s": 8.245613623735638,
+      "queries_by_node": [
+        2078076.0,
+        2154682.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "prefix_mesh",
+      "hash": "approx_bytes",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 49.14960883660252,
+      "ttft_ms": {
+        "0.5": 418.17965800873935,
+        "0.95": 1686.8063518049892,
+        "0.99": 2392.271275757521
+      },
+      "goodput_req_s": 9.857885502510957,
+      "queries_by_node": [
+        2109486.0,
+        2123272.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "prefix_mesh",
+      "hash": "exact_tokens",
+      "requests": 1280,
+      "prefix_hit_rate_percent": 47.65611452391089,
+      "ttft_ms": {
+        "0.5": 541.5650685026776,
+        "0.95": 1699.8913655261274,
+        "0.99": 2554.44576861075
+      },
+      "goodput_req_s": 9.575048648020731,
+      "queries_by_node": [
+        2119990.0,
+        2112768.0
+      ]
+    }
+  ],
+  "B": [
+    {
+      "concurrency": 32,
+      "policy": "round_robin",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 88.14858921960493,
+      "ttft_ms": {
+        "0.5": 60.77407700649928,
+        "0.95": 836.4624114401535,
+        "0.99": 1398.6728692051838
+      },
+      "goodput_req_s": 21.554641977079058,
+      "queries_by_node": [
+        447094.0,
+        441315.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "least_inflight",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 88.48717201198997,
+      "ttft_ms": {
+        "0.5": 90.54412999830674,
+        "0.95": 795.1018045525431,
+        "0.99": 1364.0634341756231
+      },
+      "goodput_req_s": 22.9322840945286,
+      "queries_by_node": [
+        436893.0,
+        451516.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "consistent_hash",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 92.34305370611959,
+      "ttft_ms": {
+        "0.5": 66.16228450729977,
+        "0.95": 511.71645688154973,
+        "0.99": 1002.5729302573021
+      },
+      "goodput_req_s": 24.178445008837446,
+      "queries_by_node": [
+        424420.0,
+        463989.0
+      ]
+    },
+    {
+      "concurrency": 32,
+      "policy": "prefix_mesh",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 90.43762501280379,
+      "ttft_ms": {
+        "0.5": 81.53597249474842,
+        "0.95": 796.3632061757394,
+        "0.99": 1376.2814152947976
+      },
+      "goodput_req_s": 23.688552084673276,
+      "queries_by_node": [
+        461112.0,
+        427297.0
+      ]
+    },
+    {
+      "concurrency": 48,
+      "policy": "round_robin",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 88.14858921960493,
+      "ttft_ms": {
+        "0.5": 81.83077549620066,
+        "0.95": 1331.687567304471,
+        "0.99": 1674.0321609168313
+      },
+      "goodput_req_s": 25.989305512860007,
+      "queries_by_node": [
+        446704.0,
+        441705.0
+      ]
+    },
+    {
+      "concurrency": 48,
+      "policy": "least_inflight",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 88.46916228899077,
+      "ttft_ms": {
+        "0.5": 108.06475249410141,
+        "0.95": 1277.6412818711838,
+        "0.99": 1620.8655830851058
+      },
+      "goodput_req_s": 27.501918090968456,
+      "queries_by_node": [
+        467195.0,
+        421214.0
+      ]
+    },
+    {
+      "concurrency": 48,
+      "policy": "consistent_hash",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 92.34305370611959,
+      "ttft_ms": {
+        "0.5": 91.29139750439208,
+        "0.95": 786.7855668242559,
+        "0.99": 1098.1123903079424
+      },
+      "goodput_req_s": 29.899666996486587,
+      "queries_by_node": [
+        424420.0,
+        463989.0
+      ]
+    },
+    {
+      "concurrency": 48,
+      "policy": "prefix_mesh",
+      "hash": "approx_bytes",
+      "requests": 320,
+      "prefix_hit_rate_percent": 88.75731785697803,
+      "ttft_ms": {
+        "0.5": 138.27207450231072,
+        "0.95": 1268.7355119167482,
+        "0.99": 1622.713760296756
+      },
+      "goodput_req_s": 27.48524093023904,
+      "queries_by_node": [
+        431290.0,
+        457119.0
+      ]
+    }
+  ],
+  "workloads": {
+    "seed": 20261127,
+    "token_count_method": "Qwen tokenizer.json without chat-template wrappers",
+    "A": {
+      "tenants": 12,
+      "sessions": 320,
+      "turns_per_session": 4,
+      "requests": 1280,
+      "system_prompt_tokens_min": 1045,
+      "system_prompt_tokens_max": 1197,
+      "final_message_content_tokens_min": 3901,
+      "final_message_content_tokens_max": 4181,
+      "final_message_content_tokens_mean": 4036.615625,
+      "distinct_content_token_estimate": 951028,
+      "arrival": "seeded exponential interarrival per turn wave",
+      "corpus": "synthetic technical dialogues with a fixed mixture of follow-up lengths"
+    },
+    "B": {
+      "documents": 20,
+      "requests": 320,
+      "zipf_exponent_within_groups": 1.2,
+      "pure_zipf_top2_theoretical_fraction": 0.5020594048318325,
+      "configured_top2_fraction": 0.8,
+      "observed_top2_fraction": 0.81875,
+      "document_tokens_min": 2085,
+      "document_tokens_max": 4027,
+      "arrival": "seeded burst schedule with alternating interarrival rates"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+File: exp1-proxy.test
+Build ID: ebf7d48b261bc11e814ca14f91bf89d978044886
+Type: alloc_space
+Time: 2026-11-27 14:27:53 CST
+Showing nodes accounting for 2929.98MB, 99.35% of 2949.22MB total
+Dropped 32 nodes (cum <= 14.75MB)
+Showing top 15 nodes out of 27
+      flat  flat%   sum%        cum   cum%
+ 1496.19MB 50.73% 50.73%  1496.19MB 50.73%  bufio.NewReaderSize (inline)
+  701.67MB 23.79% 74.52%   744.67MB 25.25%  encoding/json.(*decodeState).objectInterface
+  323.59MB 10.97% 85.50%   323.59MB 10.97%  reflect.mapassign_faststr0
+  176.52MB  5.99% 91.48%  1429.29MB 48.46%  encoding/json.Unmarshal
+   47.50MB  1.61% 93.09%    47.50MB  1.61%  reflect.MakeMapWithSize
+   44.50MB  1.51% 94.60%    44.50MB  1.51%  encoding/json.(*scanner).pushParseState
+   33.50MB  1.14% 95.74%    33.50MB  1.14%  reflect.New
+   24.50MB  0.83% 96.57%   770.17MB 26.11%  encoding/json.(*decodeState).array
+   21.50MB  0.73% 97.30%       24MB  0.81%  encoding/json.(*decodeState).literalInterface
+      20MB  0.68% 97.97%  1208.26MB 40.97%  encoding/json.(*decodeState).object
+      19MB  0.64% 98.62%       19MB  0.64%  encoding/json.unquote (inline)
+   14.50MB  0.49% 99.11%   745.67MB 25.28%  encoding/json.(*decodeState).arrayInterface
+    5.50MB  0.19% 99.30%  1434.79MB 48.65%  prefixmesh/internal/proxy.naiveFrame
+    1.50MB 0.051% 99.35%  2936.98MB 99.58%  prefixmesh/internal/proxy.stream
+         0     0% 99.35%  1208.26MB 40.97%  encoding/json.(*decodeState).unmarshal

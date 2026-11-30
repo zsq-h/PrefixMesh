@@ -1,0 +1,23 @@
+File: gateway
+Build ID: 8debb5d08e8a9788850c5c5a9ad084765704d27c
+Type: delay
+Time: 2026-11-27 14:28:00 CST
+Showing nodes accounting for 59.31ms, 100% of 59.31ms total
+Dropped 274 nodes (cum <= 0.30ms)
+Showing top 15 nodes out of 147
+      flat  flat%   sum%        cum   cum%
+   50.36ms 84.90% 84.90%    50.36ms 84.90%  runtime.unlock (inline)
+    6.13ms 10.33% 95.23%     6.13ms 10.33%  runtime._LostContendedRuntimeLock
+    2.83ms  4.77%   100%     2.83ms  4.77%  sync.(*Mutex).Unlock
+         0     0%   100%     0.79ms  1.33%  bufio.(*Reader).ReadSlice
+         0     0%   100%     0.88ms  1.48%  bufio.(*Reader).fill
+         0     0%   100%     1.36ms  2.29%  bufio.(*Writer).Flush
+         0     0%   100%     0.30ms   0.5%  encoding/json.(*decodeState).object
+         0     0%   100%     0.30ms   0.5%  encoding/json.(*decodeState).unmarshal
+         0     0%   100%     0.30ms   0.5%  encoding/json.(*decodeState).value
+         0     0%   100%     1.06ms  1.79%  github.com/redis/go-redis/v9.(*Client).Process
+         0     0%   100%     0.87ms  1.47%  github.com/redis/go-redis/v9.(*Options).init.NewDialer.func1
+         0     0%   100%     1.06ms  1.79%  github.com/redis/go-redis/v9.(*Script).EvalSha (inline)
+         0     0%   100%     1.06ms  1.79%  github.com/redis/go-redis/v9.(*Script).Run
+         0     0%   100%     0.61ms  1.02%  github.com/redis/go-redis/v9.(*baseClient)._getConn
+         0     0%   100%     1.06ms  1.79%  github.com/redis/go-redis/v9.(*baseClient)._process

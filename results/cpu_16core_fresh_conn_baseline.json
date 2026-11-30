@@ -1,0 +1,6 @@
+{
+  "source": "Python HTTP fresh connections",
+  "cpu_quota_cores": 16,
+  "ingress_p50_ms": 4.5329999999999995,
+  "ingress_p99_ms": 29.576549999999997
+}

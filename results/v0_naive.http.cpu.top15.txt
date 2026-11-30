@@ -1,0 +1,24 @@
+File: gateway
+Build ID: 8debb5d08e8a9788850c5c5a9ad084765704d27c
+Type: cpu
+Time: 2026-11-27 14:27:58 CST
+Duration: 2.10s, Total samples = 2.17s (103.16%)
+Showing nodes accounting for 1.15s, 53.00% of 2.17s total
+Dropped 236 nodes (cum <= 0.01s)
+Showing top 15 nodes out of 280
+      flat  flat%   sum%        cum   cum%
+     0.63s 29.03% 29.03%      0.63s 29.03%  internal/runtime/syscall.Syscall6
+     0.16s  7.37% 36.41%      0.16s  7.37%  runtime.futex
+     0.05s  2.30% 38.71%      0.05s  2.30%  runtime.step
+     0.04s  1.84% 40.55%      0.06s  2.76%  runtime.(*mspan).writeHeapBitsSmall
+     0.04s  1.84% 42.40%      0.06s  2.76%  runtime.findObject
+     0.03s  1.38% 43.78%      0.07s  3.23%  runtime.lock2
+     0.03s  1.38% 45.16%      0.03s  1.38%  runtime.osyield
+     0.03s  1.38% 46.54%      0.04s  1.84%  runtime.stealWork
+     0.02s  0.92% 47.47%      0.02s  0.92%  aeshashbody
+     0.02s  0.92% 48.39%      0.02s  0.92%  internal/poll.(*fdMutex).rwunlock
+     0.02s  0.92% 49.31%      0.02s  0.92%  internal/runtime/atomic.(*Uint32).CompareAndSwap (inline)
+     0.02s  0.92% 50.23%      0.03s  1.38%  net/textproto.canonicalMIMEHeaderKey
+     0.02s  0.92% 51.15%      0.59s 27.19%  prefixmesh/internal/proxy.stream
+     0.02s  0.92% 52.07%      0.02s  0.92%  runtime.(*mspan).base (inline)
+     0.02s  0.92% 53.00%      0.02s  0.92%  runtime.(*spanSet).push

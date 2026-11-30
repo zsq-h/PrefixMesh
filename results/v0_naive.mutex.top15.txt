@@ -1,0 +1,23 @@
+File: exp1-proxy.test
+Build ID: ebf7d48b261bc11e814ca14f91bf89d978044886
+Type: delay
+Time: 2026-11-27 14:27:53 CST
+Showing nodes accounting for 47.06ms, 100% of 47.06ms total
+Dropped 100 nodes (cum <= 0.24ms)
+Showing top 15 nodes out of 34
+      flat  flat%   sum%        cum   cum%
+   41.38ms 87.92% 87.92%    41.38ms 87.92%  runtime.unlock (partial-inline)
+    5.68ms 12.08%   100%     5.68ms 12.08%  runtime._LostContendedRuntimeLock
+         0     0%   100%     0.29ms  0.62%  bufio.NewReaderSize (inline)
+         0     0%   100%     0.33ms   0.7%  prefixmesh/internal/proxy.BenchmarkSSE.func1
+         0     0%   100%     0.33ms   0.7%  prefixmesh/internal/proxy.stream
+         0     0%   100%     0.29ms  0.61%  runtime.(*mcache).allocLarge
+         0     0%   100%     0.32ms  0.68%  runtime.(*mheap).alloc
+         0     0%   100%     0.32ms  0.68%  runtime.(*mheap).alloc.func1
+         0     0%   100%    16.34ms 34.71%  runtime.findRunnable
+         0     0%   100%    16.85ms 35.82%  runtime.forEachP (inline)
+         0     0%   100%    16.85ms 35.82%  runtime.forEachPInternal
+         0     0%   100%    19.31ms 41.04%  runtime.gcBgMarkWorker
+         0     0%   100%    19.30ms 41.01%  runtime.gcMarkDone
+         0     0%   100%     9.11ms 19.35%  runtime.gcMarkDone.forEachP.func5
+         0     0%   100%     2.43ms  5.16%  runtime.gcMarkDone.func2

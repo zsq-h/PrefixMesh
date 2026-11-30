@@ -1,0 +1,12 @@
+{
+  "vet": 0,
+  "race": 0,
+  "workloads": 0,
+  "startup": 0,
+  "exp3": 0,
+  "worker": 0,
+  "stub_chaos": 0,
+  "exp1": 0,
+  "latency_gate": 1,
+  "cleanup": 0
+}

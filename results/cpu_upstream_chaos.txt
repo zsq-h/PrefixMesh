@@ -1,0 +1,20 @@
+{
+  "crash": {
+    "opened": true,
+    "ejection_elapsed_s": 0.005893246998311952,
+    "failovers": 3.0,
+    "post_ejection_error_rate": 0.0,
+    "half_open_observed": true,
+    "recovered_closed": true,
+    "pass": true
+  },
+  "gray": {
+    "opened": true,
+    "ejection_elapsed_s": 9.008350200019777,
+    "failovers": 3.0,
+    "post_ejection_error_rate": 0.0,
+    "half_open_observed": true,
+    "recovered_closed": true,
+    "pass": true
+  }
+}

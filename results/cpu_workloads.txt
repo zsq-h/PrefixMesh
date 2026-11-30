@@ -1,0 +1,29 @@
+{
+  "seed": 20261127,
+  "token_count_method": "CPU lexical estimator for workload generation",
+  "A": {
+    "tenants": 12,
+    "sessions": 320,
+    "turns_per_session": 4,
+    "requests": 1280,
+    "system_prompt_tokens_min": 1040,
+    "system_prompt_tokens_max": 1197,
+    "final_message_content_tokens_min": 3905,
+    "final_message_content_tokens_max": 4175,
+    "final_message_content_tokens_mean": 4043.3375,
+    "distinct_content_token_estimate": 953856,
+    "arrival": "seeded exponential interarrival per turn wave",
+    "corpus": "synthetic technical dialogues with a fixed mixture of follow-up lengths"
+  },
+  "B": {
+    "documents": 20,
+    "requests": 320,
+    "zipf_exponent_within_groups": 1.2,
+    "pure_zipf_top2_theoretical_fraction": 0.5020594048318325,
+    "configured_top2_fraction": 0.8,
+    "observed_top2_fraction": 0.81875,
+    "document_tokens_min": 2125,
+    "document_tokens_max": 4015,
+    "arrival": "seeded burst schedule with alternating interarrival rates"
+  }
+}

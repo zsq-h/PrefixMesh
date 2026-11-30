@@ -1,0 +1,3 @@
+index, name, memory.total [MiB], driver_version
+0, NVIDIA A100-PCIE-40GB, 40960 MiB, 595.99.02
+1, NVIDIA A100-PCIE-40GB, 40960 MiB, 595.99.02

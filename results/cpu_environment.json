@@ -1,0 +1,13 @@
+{
+  "time_local": "2026-11-27T14:26:55+08:00",
+  "timezone": "Asia/Shanghai",
+  "os": "Ubuntu 22.04.5 LTS",
+  "cpu_model": "Intel Xeon Processor (Cascadelake)",
+  "cpu_quota_cores": 16.0,
+  "memory_limit_gib": 140.0,
+  "data_disk_gib": 97.87200164794922,
+  "go": "go version go1.25.5 linux/amd64",
+  "postgresql": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)",
+  "redis": "Redis server v=6.0.16 sha=00000000:0 malloc=jemalloc-5.2.1 bits=64 build=d6ed09173b889769",
+  "gpu_count": 2
+}

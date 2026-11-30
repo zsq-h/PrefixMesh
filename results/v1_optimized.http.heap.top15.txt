@@ -1,0 +1,22 @@
+File: gateway
+Build ID: 8debb5d08e8a9788850c5c5a9ad084765704d27c
+Type: alloc_space
+Time: 2026-11-27 14:28:02 CST
+Showing nodes accounting for 41.29MB, 65.06% of 63.45MB total
+Showing top 15 nodes out of 213
+      flat  flat%   sum%        cum   cum%
+    5.62MB  8.85%  8.85%     5.62MB  8.85%  bufio.NewReaderSize
+    5.01MB  7.89% 16.75%     5.01MB  7.89%  encoding/json.(*Decoder).refill
+    4.50MB  7.10% 23.84%     4.50MB  7.10%  io.ReadAll
+    3.07MB  4.83% 28.68%     3.07MB  4.83%  bufio.NewWriterSize
+    3.01MB  4.74% 33.41%     3.01MB  4.74%  runtime.allocm
+       3MB  4.73% 38.14%        3MB  4.73%  syscall.anyToSockaddr
+    2.58MB  4.06% 42.21%     2.58MB  4.06%  net/http.init.func15
+       2MB  3.15% 45.36%        2MB  3.15%  encoding/json.Marshal
+       2MB  3.15% 48.51%        2MB  3.15%  net/textproto.readMIMEHeader
+       2MB  3.15% 51.67%        2MB  3.15%  context.(*cancelCtx).propagateCancel
+       2MB  3.15% 54.82%        5MB  7.88%  prefixmesh/internal/ratelimit.(*Limiter).Reserve
+       2MB  3.15% 57.97%        3MB  4.73%  context.WithDeadlineCause
+    1.50MB  2.37% 60.33%     1.50MB  2.37%  bytes.growSlice
+    1.50MB  2.36% 62.70%     1.50MB  2.36%  net/textproto.MIMEHeader.Set
+    1.50MB  2.36% 65.06%     1.50MB  2.36%  net/http.Header.Clone
