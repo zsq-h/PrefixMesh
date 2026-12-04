@@ -17,34 +17,6 @@ PrefixMesh is a two-plane AI inference infrastructure system written in Go (with
 
 ---
 
-## System Architecture
-
-```mermaid
-flowchart LR
-    Client["Client / Agent SDK"] --> GW["Go Gateway (cmd/gateway)"]
-
-    subgraph DataPlane["Data Plane (Go)"]
-        GW --> RL["Redis Lua RPM/TPM Limiter\n(Pre-deduct + Bidirectional Settle)"]
-        RL --> Cache["Tenant Cache +\nsingleflight.DoChan"]
-        Cache --> Router["Canonicalizer + 256-Shard Prefix LRU\n+ vLLM Telemetry Scorer + P2C Overflow"]
-        Router --> Proxy["Zero-Alloc SSE Proxy\n(sync.Pool + Conn Pool + Circuit Breaker)"]
-    end
-
-    Proxy --> V0["vLLM Replica 0 (A100-40GB)\nAPC + Prometheus /metrics"]
-    Proxy --> V1["vLLM Replica 1 (A100-40GB)\nAPC + Prometheus /metrics"]
-
-    subgraph ExecPlane["Durable Agent Execution Plane"]
-        GW --> PG[("PostgreSQL 14 (pgx/v5)\nRun / Step / Ledger / Audit")]
-        GW --> RS[("Redis Streams\nConsumer Group + PEL/DLQ")]
-        RS --> Worker["Agent Worker (cmd/agent-worker)"]
-        Worker --> PG
-        Worker --> GW
-        Worker --> Tool["Idempotent Tool Server\n(cmd/tool-server)"]
-    end
-```
-
----
-
 ## Verified Benchmark Highlights
 
 All results below are reproduced end-to-end on real Redis 6, PostgreSQL 14, and dual `NVIDIA A100-PCIE-40GB` GPUs running `vLLM 0.24.0` (`Qwen2.5-7B-Instruct`). Detailed raw tables, 10,000-resample paired bootstrap 95% CIs, and pprof profiles are documented in [`results/REPORT.md`](results/REPORT.md).
